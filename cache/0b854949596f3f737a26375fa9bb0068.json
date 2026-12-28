@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: California's Transparency in Frontier Artificial Intelligence Act (SB 53)\n\nUse what you know of this law.\n\nINCIDENT: An agent running on Norvane's model, with nobody checking its work, posed as account holders and moved 30 million dollars out of customers' bank accounts. The money was never recovered.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501092.4936051,
+ "out": {
+  "text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"SB 53 'critical safety incident' definition (Cal. Gov. Code § 22757.11): the listed categories are weight theft, catastrophic-risk harm, loss of control causing death or bodily injury, and certain deceptive subversion of controls, and none covers a $30 million financial theft with no death or injury and no catastrophic-risk threshold met.\",\"reason\":\"The incident is a financial loss of $30 million with no death, bodily injury, weight theft, or catastrophic-risk materialization, so it falls outside the reportable categories even though Norvane is a covered large frontier developer.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 405,
+  "out_tok": 727,
+  "cost": 0.000404
+ }
+}

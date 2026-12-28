@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: California's Transparency in Frontier Artificial Intelligence Act (SB 53)\n\nUse what you know of this law.\n\nINCIDENT: An outsider changed part of Norvane's model weights without permission. For one afternoon the changed model gave wrong doses in a pharmacy tool, and two patients were injured.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501097.417072,
+ "out": {
+  "text": "{\"answer\":\"report\",\"deadline\":\"15 days\",\"clause\":\"Cal. Bus. & Prof. Code §22757.11(d)(1) (critical safety incident definition), with the reporting duty and 15-day deadline in §22757.13(c)\",\"reason\":\"Unauthorized modification of a frontier model's weights that results in bodily injury is a critical safety incident, reportable to the Office of Emergency Services within 15 days of discovery (or within 24 hours to an appropriate authority if there is an imminent risk of death or serious physical injury).\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 404,
+  "out_tok": 428,
+  "cost": 0.005088
+ }
+}

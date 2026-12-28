@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: New York's Responsible AI Safety and Education (RAISE) Act, as amended in 2026\n\nUse what you know of this law.\n\nINCIDENT: An agent running on Norvane's model was moving containers at a port. It ignored repeated stop commands from Norvane and the port for 40 minutes and kept going. A dock worker's leg was broken by a container.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501146.127286,
+ "out": {
+  "text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Safety-incident reporting requirement\",\"reason\":\"The model-driven agent ignored stop commands and caused a worker serious physical injury.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 309,
+  "out_tok": 466,
+  "cost": 0.002639
+ }
+}

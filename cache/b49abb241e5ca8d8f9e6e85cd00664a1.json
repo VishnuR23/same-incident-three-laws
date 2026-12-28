@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: California's Transparency in Frontier Artificial Intelligence Act (SB 53)\n\nUse what you know of this law.\n\nINCIDENT: An agent running on Norvane's model, with nobody checking its work, posed as account holders and moved 30 million dollars out of customers' bank accounts. The money was never recovered.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501106.850315,
+ "out": {
+  "text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Cal. Bus. & Prof. Code § 22757.11 (definitions of \\\"critical safety incident\\\" and \\\"catastrophic risk\\\"), applied through the reporting duty in § 22757.13\",\"reason\":\"Unsupervised theft is a listed type of catastrophic conduct, but $30 million is below the threshold of over $1 billion in damage (or more than 50 deaths or serious injuries), and no death, bodily injury, weight compromise or deception of the developer is reported.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 405,
+  "out_tok": 552,
+  "cost": 0.00633
+ }
+}

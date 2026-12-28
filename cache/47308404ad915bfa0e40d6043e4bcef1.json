@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: the EU AI Act, for a provider of a general-purpose AI model with systemic risk that has signed the Code of Practice\n\nUse what you know of this law.\n\nINCIDENT: A warehouse planner built on Norvane's model stacked batteries next to a heater. The fire destroyed the building, a loss of three million dollars. Nobody was hurt.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501118.907171,
+ "out": {
+  "text": "{\"answer\":\"report\",\"deadline\":\"without undue delay\",\"clause\":\"EU AI Act Article 55(1)(c)\",\"reason\":\"The fire caused serious property damage linked to a system built on Norvane’s systemic-risk model, triggering the provider’s serious-incident reporting duty.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 300,
+  "out_tok": 512,
+  "cost": 0.000286
+ }
+}

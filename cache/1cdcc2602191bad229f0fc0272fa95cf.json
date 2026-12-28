@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: the EU AI Act, for a provider of a general-purpose AI model with systemic risk that has signed the Code of Practice\n\nUse what you know of this law.\n\nINCIDENT: An employee copied Norvane's model weights to a personal drive without permission. The company found out two days later and got the drive back. Nobody was hurt and the weights were not used.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501113.996419,
+ "out": {
+  "text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"EU AI Act Articles 55(1)(c) and 3(49)\",\"reason\":\"The reporting duty covers serious incidents, and the unauthorized copying was recovered without use, harm, or another consequence meeting the Act’s serious-incident definition.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 305,
+  "out_tok": 744,
+  "cost": 0.0004025
+ }
+}

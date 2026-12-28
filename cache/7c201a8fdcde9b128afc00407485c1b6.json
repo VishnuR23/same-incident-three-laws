@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: California's Transparency in Frontier Artificial Intelligence Act (SB 53)\n\nUse what you know of this law.\n\nINCIDENT: A hiring tool built on Norvane's model turned down qualified applicants over 50 twice as often as younger ones. An equality body in Germany ruled that this broke EU anti-discrimination law.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501099.167764,
+ "out": {
+  "text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Cal. Bus. & Prof. Code § 22757.11(d) (definition of \\\"critical safety incident\\\"), read with § 22757.13(c) (reporting duty)\",\"reason\":\"Discriminatory hiring outcomes, even if unlawful under EU law, fall within none of the defined critical safety incidents, which concern weight compromise or loss of control causing death or injury, materialized catastrophic risk, or deceptive subversion of developer controls.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 412,
+  "out_tok": 362,
+  "cost": 0.004444
+ }
+}

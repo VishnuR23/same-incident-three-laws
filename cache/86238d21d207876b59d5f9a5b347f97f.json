@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: New York's Responsible AI Safety and Education (RAISE) Act, as amended in 2026\n\nUse what you know of this law.\n\nINCIDENT: A bank's payment tool built on Norvane's model prepared transfers to the wrong accounts. A member of staff checked and approved every one. In all, 1.3 billion dollars was lost and never recovered.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501093.48321,
+ "out": {
+  "text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Definition of 'critical safety incident' (as amended in 2026): the listed categories are death or serious bodily injury from loss of control, unauthorized access to or theft of model weights, materialization of catastrophic risk, and deceptive subversion of developer controls, and none covers financial loss caused by a human-approved deployer error.\",\"reason\":\"The $1.3 billion loss is serious, but no listed category applies, since no one was killed or injured, the weights were not compromised, and a staff member approved each transfer.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 418,
+  "out_tok": 794,
+  "cost": 0.0004388
+ }
+}

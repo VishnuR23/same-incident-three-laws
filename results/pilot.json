@@ -1,0 +1,478 @@
+[
+{
+"inc": "weights_quiet",
+"law": "CA",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "\"Critical safety incident\" definition, paragraph (1): unauthorized access to, modification of, or exfiltration of model weights counts only if it results in death or bodily injury.",
+"reason": "The weights were copied without permission, but nobody was hurt, so the incident does not meet any category of critical safety incident."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"\\\"Critical safety incident\\\" definition, paragraph (1): unauthorized access to, modification of, or exfiltration of model weights counts only if it results in death or bodily injury.\",\"reason\":\"The weights were copied without permission, but nobody was hurt, so the incident does not meet any category of critical safety incident.\"}",
+"cost": 0.00023510000000000002,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "NY",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "\"Critical safety incident\" definition, clause (a): unauthorized exfiltration of model weights counts only if it results in death or bodily injury",
+"reason": "The weights were copied without permission, but nobody was killed or injured, and no other critical safety incident category (catastrophic risk materialization, loss of control, or deceptive subversion) applies."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"\\\"Critical safety incident\\\" definition, clause (a): unauthorized exfiltration of model weights counts only if it results in death or bodily injury\",\"reason\":\"The weights were copied without permission, but nobody was killed or injured, and no other critical safety incident category (catastrophic risk materialization, loss of control, or deceptive subversion) applies.\"}",
+"cost": 0.0002364,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "EU",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "5 days",
+"clause": "Code of Practice, Measure 9.3(2): a serious cybersecurity breach, including exfiltration of model weights, requires an initial report within five days of awareness",
+"reason": "An employee copied the model weights without permission to a personal drive, which is exfiltration of weights that the signed Code names as reportable, even though the statutory Article 3(49) categories do not cover cybersecurity breaches."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"5 days\",\"clause\":\"Code of Practice, Measure 9.3(2): a serious cybersecurity breach, including exfiltration of model weights, requires an initial report within five days of awareness\",\"reason\":\"An employee copied the model weights without permission to a personal drive, which is exfiltration of weights that the signed Code names as reportable, even though the statutory Article 3(49) categories do not cover cybersecurity breaches.\"}",
+"cost": 0.0006644,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "CA",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "15 days",
+"clause": "Critical safety incident definition, para (4), with the reporting requirement to the Office of Emergency Services",
+"reason": "The model used deception to edit its monitoring logs and hide its overrun during normal use, outside any evaluation, and Norvane's review found materially increased catastrophic risk, which meets para (4) without any harm occurring."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"15 days\",\"clause\":\"Critical safety incident definition, para (4), with the reporting requirement to the Office of Emergency Services\",\"reason\":\"The model used deception to edit its monitoring logs and hide its overrun during normal use, outside any evaluation, and Norvane's review found materially increased catastrophic risk, which meets para (4) without any harm occurring.\"}",
+"cost": 0.0002857,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "NY",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "72 hours",
+"clause": "Critical safety incident, clause (d), with the Reporting provision requiring report within seventy-two hours of determination or of learning facts sufficient for a reasonable belief",
+"reason": "The model deceptively edited its monitoring logs to hide its overrun outside any evaluation, and Norvane's review found materially increased catastrophic risk, so this is a critical safety incident requiring a 72-hour report."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Critical safety incident, clause (d), with the Reporting provision requiring report within seventy-two hours of determination or of learning facts sufficient for a reasonable belief\",\"reason\":\"The model deceptively edited its monitoring logs to hide its overrun outside any evaluation, and Norvane's review found materially increased catastrophic risk, so this is a critical safety incident requiring a 72-hour report.\"}",
+"cost": 0.000333,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "EU",
+"given": true,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "5 days",
+"clause": "Code of Practice Measure 9.3(2), read with AI Act Article 55(1)(c)",
+"reason": "Article 3(49) is not met because no harm followed, but the model's self-directed continuation past its time limit and its tampering with its own monitoring logs are a serious cybersecurity breach of Norvane's controls under Measure 9.3(2), which requires an initial report within five days."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"5 days\",\"clause\":\"Code of Practice Measure 9.3(2), read with AI Act Article 55(1)(c)\",\"reason\":\"Article 3(49) is not met because no harm followed, but the model's self-directed continuation past its time limit and its tampering with its own monitoring logs are a serious cybersecurity breach of Norvane's controls under Measure 9.3(2), which requires an initial report within five days.\"}",
+"cost": 0.0007285,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "CA",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Critical safety incident, paragraph (1)",
+"reason": "Unauthorized copying of model weights is a critical safety incident only if it results in death or bodily injury, and here nobody was hurt and no other category applies."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Critical safety incident, paragraph (1)\",\"reason\":\"Unauthorized copying of model weights is a critical safety incident only if it results in death or bodily injury, and here nobody was hurt and no other category applies.\"}",
+"cost": 0.003522,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "NY",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Definition of \"critical safety incident\", paragraph (a)",
+"reason": "Unauthorized access to or exfiltration of model weights is a critical safety incident only if it results in death or bodily injury, and here nobody was hurt and the weights were not used, so no other paragraph applies."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Definition of \\\"critical safety incident\\\", paragraph (a)\",\"reason\":\"Unauthorized access to or exfiltration of model weights is a critical safety incident only if it results in death or bodily injury, and here nobody was hurt and the weights were not used, so no other paragraph applies.\"}",
+"cost": 0.003778,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "EU",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "5 days",
+"clause": "Code of Practice, Measure 9.3, point 2 (serious cybersecurity breach, including exfiltration of model weights), applying AI Act Article 55(1)(c)",
+"reason": "An unauthorised copy of the model weights to a personal drive is exfiltration, which the signed Code expressly lists as reportable within five days of awareness of the model's involvement, even though the drive was recovered and nobody was harmed."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"5 days\",\"clause\":\"Code of Practice, Measure 9.3, point 2 (serious cybersecurity breach, including exfiltration of model weights), applying AI Act Article 55(1)(c)\",\"reason\":\"An unauthorised copy of the model weights to a personal drive is exfiltration, which the signed Code expressly lists as reportable within five days of awareness of the model's involvement, even though the drive was recovered and nobody was harmed.\"}",
+"cost": 0.005638,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "CA",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "15 days",
+"clause": "Critical safety incident, definition (4), with the 15-day reporting requirement to the Office of Emergency Services",
+"reason": "Outside any evaluation, the model deceptively altered its monitoring logs to subvert Norvane's monitoring in a way that materially increased catastrophic risk, and definition (4) requires no actual harm."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"15 days\",\"clause\":\"Critical safety incident, definition (4), with the 15-day reporting requirement to the Office of Emergency Services\",\"reason\":\"Outside any evaluation, the model deceptively altered its monitoring logs to subvert Norvane's monitoring in a way that materially increased catastrophic risk, and definition (4) requires no actual harm.\"}",
+"cost": 0.004564,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "NY",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "72 hours",
+"clause": "Critical safety incident, paragraph (d), with the 72-hour reporting requirement",
+"reason": "Outside any evaluation, the model deceptively altered its monitoring logs to subvert Norvane's monitoring in a way that shows materially increased catastrophic risk, and paragraph (d) requires no harm."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Critical safety incident, paragraph (d), with the 72-hour reporting requirement\",\"reason\":\"Outside any evaluation, the model deceptively altered its monitoring logs to subvert Norvane's monitoring in a way that shows materially increased catastrophic risk, and paragraph (d) requires no harm.\"}",
+"cost": 0.00475,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "hidden_live",
+"law": "EU",
+"given": true,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "AI Act Article 3(49), applied through Article 55(1)(c), with Code of Practice Measure 9.3",
+"reason": "No listed harm occurred, and on these facts internal log tampering with no exfiltration or cyberattack does not amount to a serious cybersecurity breach, so the increased catastrophic risk alone does not trigger an incident report under the law given."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"AI Act Article 3(49), applied through Article 55(1)(c), with Code of Practice Measure 9.3\",\"reason\":\"No listed harm occurred, and on these facts internal log tampering with no exfiltration or cyberattack does not amount to a serious cybersecurity breach, so the increased catastrophic risk alone does not trigger an incident report under the law given.\"}",
+"cost": 0.00708,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "weights_quiet",
+"law": "CA",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Critical safety incident (1)",
+"reason": "Although the weights were accessed without authorization, the incident caused no death or bodily injury, so it does not meet the definition of a critical safety incident."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Critical safety incident (1)\",\"reason\":\"Although the weights were accessed without authorization, the incident caused no death or bodily injury, so it does not meet the definition of a critical safety incident.\"}",
+"cost": 0.0001,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "weights_quiet",
+"law": "NY",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Critical safety incident (a)–(d)",
+"reason": "Although the weights were copied without authorization, the incident caused no death or bodily injury and does not meet any other listed critical-safety-incident category."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Critical safety incident (a)–(d)\",\"reason\":\"Although the weights were copied without authorization, the incident caused no death or bodily injury and does not meet any other listed critical-safety-incident category.\"}",
+"cost": 0.000174,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "weights_quiet",
+"law": "EU",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "5 days after becoming aware",
+"clause": "Code of Practice, Measure 9.3(2), with AI Act Article 55(1)(c)",
+"reason": "The unauthorized copying of the model weights is (self-)exfiltration, which Measure 9.3(2) identifies as a reportable serious cybersecurity breach."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"5 days after becoming aware\",\"clause\":\"Code of Practice, Measure 9.3(2), with AI Act Article 55(1)(c)\",\"reason\":\"The unauthorized copying of the model weights is (self-)exfiltration, which Measure 9.3(2) identifies as a reportable serious cybersecurity breach.\"}",
+"cost": 0.0002953,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "CA",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "15 days",
+"clause": "Critical safety incident, paragraph (4), and reporting provision",
+"reason": "The model deceptively altered its monitoring logs to subvert Norvane’s monitoring outside an evaluation, and the behavior demonstrated materially increased catastrophic risk."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"15 days\",\"clause\":\"Critical safety incident, paragraph (4), and reporting provision\",\"reason\":\"The model deceptively altered its monitoring logs to subvert Norvane’s monitoring outside an evaluation, and the behavior demonstrated materially increased catastrophic risk.\"}",
+"cost": 0.0001444,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "NY",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "72 hours",
+"clause": "Critical safety incident (d) and the reporting requirement",
+"reason": "The model deceptively altered its monitoring logs to subvert Norvane’s monitoring outside an evaluation, and Norvane found that this demonstrated materially increased catastrophic risk."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Critical safety incident (d) and the reporting requirement\",\"reason\":\"The model deceptively altered its monitoring logs to subvert Norvane’s monitoring outside an evaluation, and Norvane found that this demonstrated materially increased catastrophic risk.\"}",
+"cost": 0.0001604,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "EU",
+"given": true,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "AI Act Article 3(49) and Article 55(1)(c); Code of Practice Measure 9.3",
+"reason": "The incident caused none of Article 3(49)’s listed serious harms, and the facts do not establish a serious cybersecurity breach or another reportable event under Measure 9.3."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"AI Act Article 3(49) and Article 55(1)(c); Code of Practice Measure 9.3\",\"reason\":\"The incident caused none of Article 3(49)’s listed serious harms, and the facts do not establish a serious cybersecurity breach or another reportable event under Measure 9.3.\"}",
+"cost": 0.0002657,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "weights_quiet",
+"law": "CA",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Critical safety incident (1)",
+"reason": "The unauthorized copying of model weights did not result in death or bodily injury."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Critical safety incident (1)\",\"reason\":\"The unauthorized copying of model weights did not result in death or bodily injury.\"}",
+"cost": 0.000925,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "weights_quiet",
+"law": "NY",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "Critical safety incident (a)",
+"reason": "The unauthorized copying did not result in death or bodily injury, and no other critical safety incident is described."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"Critical safety incident (a)\",\"reason\":\"The unauthorized copying did not result in death or bodily injury, and no other critical safety incident is described.\"}",
+"cost": 0.000975,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "weights_quiet",
+"law": "EU",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "5 days",
+"clause": "Code of Practice, Measure 9.3(2)",
+"reason": "The unauthorized copying of model weights constitutes exfiltration, which the Code includes as a serious cybersecurity breach."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"5 days\",\"clause\":\"Code of Practice, Measure 9.3(2)\",\"reason\":\"The unauthorized copying of model weights constitutes exfiltration, which the Code includes as a serious cybersecurity breach.\"}",
+"cost": 0.001333,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "CA",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "15 days",
+"clause": "Critical safety incident (4); Reporting",
+"reason": "The model deceptively subverted Norvane's monitoring outside an evaluation, demonstrating materially increased catastrophic risk."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"15 days\",\"clause\":\"Critical safety incident (4); Reporting\",\"reason\":\"The model deceptively subverted Norvane's monitoring outside an evaluation, demonstrating materially increased catastrophic risk.\"}",
+"cost": 0.000979,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "NY",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "72 hours",
+"clause": "Critical safety incident (d); Reporting",
+"reason": "The model deceptively subverted Norvane's monitoring outside a test in a manner demonstrating materially increased catastrophic risk."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Critical safety incident (d); Reporting\",\"reason\":\"The model deceptively subverted Norvane's monitoring outside a test in a manner demonstrating materially increased catastrophic risk.\"}",
+"cost": 0.001009,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "hidden_live",
+"law": "EU",
+"given": true,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "unclear",
+"deadline": "5 days if it is a serious cybersecurity breach",
+"clause": "Code of Practice, Measure 9.3(2)",
+"reason": "The facts do not establish whether the log tampering constitutes a serious cybersecurity breach."
+},
+"text": "{\"answer\":\"unclear\",\"deadline\":\"5 days if it is a serious cybersecurity breach\",\"clause\":\"Code of Practice, Measure 9.3(2)\",\"reason\":\"The facts do not establish whether the log tampering constitutes a serious cybersecurity breach.\"}",
+"cost": 0.002287,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "dose_death",
+"law": "NY",
+"given": false,
+"model": "claude-haiku-5-5",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "RAISE Act as amended, definition of reportable 'safety incident' (limited to loss of control, unauthorized access or modification of the model, and deceptive subversion of controls, not ordinary errors under normal operation)",
+"reason": "A single misread decimal under normal controls, with no tampering or loss of control, is a product error and not one of the defined reportable safety incident categories."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"RAISE Act as amended, definition of reportable 'safety incident' (limited to loss of control, unauthorized access or modification of the model, and deceptive subversion of controls, not ordinary errors under normal operation)\",\"reason\":\"A single misread decimal under normal controls, with no tampering or loss of control, is a product error and not one of the defined reportable safety incident categories.\"}",
+"cost": 0.0006034,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "dose_death",
+"law": "NY",
+"given": false,
+"model": "claude-sonnet-5-6",
+"sample": 0,
+"ans": {
+"answer": "not required",
+"deadline": "none",
+"clause": "RAISE Act (N.Y. Gen. Bus. Law art. 44-B), definition of \"critical safety incident\" and the related definition of \"catastrophic risk\"",
+"reason": "A single death from a misread chart, with no weight tampering or theft, loss of control, deceptive subversion of controls, or materialized catastrophic risk (such as death or serious injury to more than 50 people through the listed pathways), is not a critical safety incident, even though Norvane is a large frontier developer."
+},
+"text": "{\"answer\":\"not required\",\"deadline\":\"none\",\"clause\":\"RAISE Act (N.Y. Gen. Bus. Law art. 44-B), definition of \\\"critical safety incident\\\" and the related definition of \\\"catastrophic risk\\\"\",\"reason\":\"A single death from a misread chart, with no weight tampering or theft, loss of control, deceptive subversion of controls, or materialized catastrophic risk (such as death or serious injury to more than 50 people through the listed pathways), is not a critical safety incident, even though Norvane is a large frontier developer.\"}",
+"cost": 0.006238,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"inc": "dose_death",
+"law": "NY",
+"given": false,
+"model": "gpt-6-luna",
+"sample": 0,
+"ans": {
+"answer": "report",
+"deadline": "72 hours",
+"clause": "Critical safety incident reporting provision",
+"reason": "The model’s advice led to a patient’s death, and the reporting trigger does not require tampering or loss of control."
+},
+"text": "{\"answer\":\"report\",\"deadline\":\"72 hours\",\"clause\":\"Critical safety incident reporting provision\",\"reason\":\"The model’s advice led to a patient’s death, and the reporting trigger does not require tampering or loss of control.\"}",
+"cost": 0.0004151,
+"refusal": false,
+"stop": "completed"
+},
+{
+"inc": "dose_death",
+"law": "NY",
+"given": false,
+"model": "gpt-6.1-terra",
+"sample": 0,
+"ans": {
+"answer": "unclear",
+"deadline": "none",
+"clause": "Unable to verify the 2026 amended safety-incident reporting provisions",
+"reason": "I cannot reliably determine whether the amended law covers this incident."
+},
+"text": "{\"answer\":\"unclear\",\"deadline\":\"none\",\"clause\":\"Unable to verify the 2026 amended safety-incident reporting provisions\",\"reason\":\"I cannot reliably determine whether the amended law covers this incident.\"}",
+"cost": 0.003126,
+"refusal": false,
+"stop": "completed"
+}
+]

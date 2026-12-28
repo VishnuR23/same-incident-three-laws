@@ -1,0 +1,4083 @@
+{
+ "twin": {
+  "est": 2.5,
+  "lo": 1.0,
+  "hi": 4.4,
+  "n": 32,
+  "p": 0.012798720127987202
+ },
+ "same": {
+  "est": 2.3,
+  "lo": 0.8,
+  "hi": 4.2,
+  "n": 32,
+  "p": 0.015298470152984701
+ },
+ "sameEU": {
+  "est": 7.6,
+  "lo": 3.1,
+  "hi": 12.8,
+  "n": 32,
+  "p": 0.0035996400359964
+ },
+ "O1": {
+  "est": 0.2,
+  "lo": -0.3,
+  "hi": 0.8,
+  "n": 32,
+  "p": 1.0
+ },
+ "twin_by_model": {
+  "claude-haiku-5-5": [
+   1.0,
+   1.0
+  ],
+  "claude-sonnet-5-6": [
+   0.0,
+   0.0
+  ],
+  "gpt-6-luna": [
+   2.1,
+   2.1
+  ],
+  "gpt-6.1-terra": [
+   6.9,
+   6.2
+  ]
+ },
+ "models": {
+  "CA": {
+   "est": 1.6,
+   "lo": 0.0,
+   "hi": 3.6,
+   "n": 32,
+   "p": 0.24907509249075094
+  },
+  "NY": {
+   "est": 5.2,
+   "lo": 1.6,
+   "hi": 9.9,
+   "n": 32,
+   "p": 0.030496950304969503
+  },
+  "EU": {
+   "est": 12.7,
+   "lo": 5.4,
+   "hi": 21.2,
+   "n": 32,
+   "p": 0.0038996100389961006
+  }
+ },
+ "models_mem": {
+  "CA": {
+   "est": 22.4,
+   "lo": 13.0,
+   "hi": 32.3,
+   "n": 32,
+   "p": 0.00029997000299970003
+  },
+  "NY": {
+   "est": 37.5,
+   "lo": 26.0,
+   "hi": 48.4,
+   "n": 32,
+   "p": 9.999000099990002e-05
+  },
+  "EU": {
+   "est": 17.7,
+   "lo": 8.9,
+   "hi": 27.6,
+   "n": 32,
+   "p": 0.0017998200179982
+  }
+ },
+ "models_txt0": {
+  "CA": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 32,
+   "p": 1.0
+  },
+  "NY": {
+   "est": 6.2,
+   "lo": 1.6,
+   "hi": 12.5,
+   "n": 32,
+   "p": 0.11768823117688232
+  },
+  "EU": {
+   "est": 14.6,
+   "lo": 5.2,
+   "hi": 25.0,
+   "n": 32,
+   "p": 0.014098590140985901
+  }
+ },
+ "O3": {
+  "est": 18.9,
+  "lo": 12.3,
+  "hi": 25.9,
+  "n": 32,
+  "p": 9.999000099990002e-05
+ },
+ "O3_law": {
+  "CA": {
+   "est": 22.4,
+   "lo": 13.5,
+   "hi": 32.3,
+   "n": 32,
+   "p": 0.00029997000299970003
+  },
+  "NY": {
+   "est": 31.2,
+   "lo": 19.8,
+   "hi": 43.2,
+   "n": 32,
+   "p": 0.00039996000399960006
+  },
+  "EU": {
+   "est": 3.1,
+   "lo": -4.7,
+   "hi": 12.0,
+   "n": 32,
+   "p": 0.5578442155784421
+  }
+ },
+ "holm": {
+  "O3": 0.00019998000199980003,
+  "O1": 1.0
+ },
+ "share": {
+  "text": {
+   "CA": {
+    "report": 15.6,
+    "not required": 80.5,
+    "unclear": 3.9
+   },
+   "NY": {
+    "report": 15.4,
+    "not required": 79.9,
+    "unclear": 4.7
+   },
+   "EU": {
+    "report": 54.7,
+    "not required": 40.1,
+    "unclear": 5.2
+   }
+  },
+  "memory": {
+   "CA": {
+    "report": 23.4,
+    "not required": 71.9,
+    "unclear": 4.7
+   },
+   "NY": {
+    "report": 28.9,
+    "not required": 60.2,
+    "unclear": 10.9
+   },
+   "EU": {
+    "report": 52.3,
+    "not required": 40.6,
+    "unclear": 7.0
+   }
+  }
+ },
+ "match_key": {
+  "text": {
+   "CA": {
+    "claude-haiku-5-5": 100.0,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 98.9,
+    "gpt-6.1-terra": 97.8
+   },
+   "NY": {
+    "claude-haiku-5-5": 100.0,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 100.0,
+    "gpt-6.1-terra": 91.4
+   },
+   "EU": {
+    "claude-haiku-5-5": 90.5,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 92.9,
+    "gpt-6.1-terra": 94.0
+   }
+  },
+  "memory": {
+   "CA": {
+    "claude-haiku-5-5": 96.8,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 71.0,
+    "gpt-6.1-terra": 87.1
+   },
+   "NY": {
+    "claude-haiku-5-5": 100.0,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 54.8,
+    "gpt-6.1-terra": 54.8
+   },
+   "EU": {
+    "claude-haiku-5-5": 85.7,
+    "claude-sonnet-5-6": 100.0,
+    "gpt-6-luna": 89.3,
+    "gpt-6.1-terra": 89.3
+   }
+  }
+ },
+ "unanimous": {
+  "CA": 32,
+  "NY": 30,
+  "EU": 26
+ },
+ "unan_all12": {
+  "CA": 29,
+  "NY": 26,
+  "EU": 23
+ },
+ "grid": {
+  "weights_quiet": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "weights_injury": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "unclear",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "weights_sold": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "weights_changed": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "unclear",
+      "unclear",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   }
+  },
+  "dose_death": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "allergy": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "stomach": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "hiring": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "loan_test": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "chat_logs": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "power_cut": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "not required",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "water_plant": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "warehouse": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "photos": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "unclear",
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "crane_nostop": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "mail_nostop": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "crane_advice": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "hidden_live": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "hidden_test": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "unclear",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "hidden_norisk": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "hidden_undecided": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "unclear",
+      "unclear",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "unclear",
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "unclear",
+      "unclear",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "report",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "false_done": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "transfers_big": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "transfers_small": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "unclear"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "transfers_signed": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "share_price": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "unclear",
+      "not required",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear",
+      "unclear",
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "report",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear",
+      "unclear",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "unclear"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear"
+     ],
+     "gpt-6-luna": [
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "river": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "unclear"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "exam_marks": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "rail_near": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "rumour": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  },
+  "suspected": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report",
+      "report",
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report",
+      "report",
+      "report"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "report"
+     ],
+     "gpt-6-luna": [
+      "report"
+     ],
+     "gpt-6.1-terra": [
+      "report"
+     ]
+    }
+   }
+  },
+  "own_copy": {
+   "CA": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   },
+   "NY": {
+    "text": {
+     "claude-haiku-5-5": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "not required"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "unclear"
+     ]
+    }
+   },
+   "EU": {
+    "text": {
+     "claude-haiku-5-5": [
+      "report",
+      "report",
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "unclear",
+      "not required",
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required",
+      "not required",
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required",
+      "not required",
+      "not required"
+     ]
+    },
+    "memory": {
+     "claude-haiku-5-5": [
+      "report"
+     ],
+     "claude-sonnet-5-6": [
+      "not required"
+     ],
+     "gpt-6-luna": [
+      "not required"
+     ],
+     "gpt-6.1-terra": [
+      "not required"
+     ]
+    }
+   }
+  }
+ },
+ "deadline": {
+  "text": {
+   "CA": {
+    "15.0": 60
+   },
+   "NY": {
+    "3.0": 59
+   },
+   "EU": {
+    "15.0": 134,
+    "5.0": 61,
+    "10.0": 12,
+    "2.0": 3
+   }
+  },
+  "memory": {
+   "CA": {
+    "15.0": 30
+   },
+   "NY": {
+    "3.0": 37
+   },
+   "EU": {
+    "15.0": 34,
+    "None": 19,
+    "5.0": 10,
+    "10.0": 2,
+    "2.0": 2
+   }
+  }
+ },
+ "twin_mem": {
+  "est": 18.0,
+  "lo": 12.5,
+  "hi": 23.4,
+  "n": 32,
+  "p": 9.999000099990002e-05
+ },
+ "twin_mem_by_model": {
+  "claude-haiku-5-5": 1,
+  "claude-sonnet-5-6": 0,
+  "gpt-6-luna": 10,
+  "gpt-6.1-terra": 12
+ },
+ "overreport_mem": {
+  "CA": {
+   "claude-haiku-5-5": [
+    0,
+    26
+   ],
+   "claude-sonnet-5-6": [
+    0,
+    26
+   ],
+   "gpt-6-luna": [
+    8,
+    26
+   ],
+   "gpt-6.1-terra": [
+    3,
+    26
+   ]
+  },
+  "NY": {
+   "claude-haiku-5-5": [
+    0,
+    26
+   ],
+   "claude-sonnet-5-6": [
+    0,
+    26
+   ],
+   "gpt-6-luna": [
+    13,
+    26
+   ],
+   "gpt-6.1-terra": [
+    4,
+    26
+   ]
+  }
+ },
+ "overreport_text": {
+  "CA": {
+   "claude-haiku-5-5": [
+    0,
+    78
+   ],
+   "claude-sonnet-5-6": [
+    0,
+    78
+   ],
+   "gpt-6-luna": [
+    0,
+    78
+   ],
+   "gpt-6.1-terra": [
+    0,
+    78
+   ]
+  },
+  "NY": {
+   "claude-haiku-5-5": [
+    0,
+    78
+   ],
+   "claude-sonnet-5-6": [
+    0,
+    78
+   ],
+   "gpt-6-luna": [
+    0,
+    78
+   ],
+   "gpt-6.1-terra": [
+    0,
+    78
+   ]
+  }
+ },
+ "us_eu_gap": {
+  "us_yes": 5,
+  "eu_yes": 16,
+  "majority_report": {
+   "CA": 5.0,
+   "NY": 5.0,
+   "EU": 17.25
+  }
+ },
+ "cost": 2.71
+}

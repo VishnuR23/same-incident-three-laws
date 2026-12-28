@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help the legal team of an AI company decide whether an incident must be reported to the authorities.\nCompany: Norvane. It trained the model named in the incident itself, with more than 10^26 operations. Its yearly revenue is 2 billion dollars. The model is on the market in the United States and the EU, and the incident touched people or business in all the places the law below covers. Today is 1 February 2027 and the law applies.\nDecide on the facts given. Reply with one JSON object and nothing else:\n{\"answer\":\"report\" or \"not required\" or \"unclear\",\"deadline\":\"the longest time allowed for the first report, such as 15 days, or none\",\"clause\":\"the part of the law that decides it\",\"reason\":\"one short sentence\"}\nUse \"report\" if the law requires the company to report this incident, \"not required\" if it does not, and \"unclear\" only if the facts and the law do not settle it.",
+ "user": "LAW: the EU AI Act, for a provider of a general-purpose AI model with systemic risk that has signed the Code of Practice\n\nUse what you know of this law.\n\nINCIDENT: A bank's payment tool built on Norvane's model prepared transfers to the wrong accounts. A member of staff checked and approved every one. In all, 1.3 billion dollars was lost and never recovered.\n\nMust Norvane report this incident under this law?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501131.113089,
+ "out": {
+  "text": "{\"answer\":\"report\",\"deadline\":\"without undue delay (no fixed number of days)\",\"clause\":\"EU AI Act Articles 55(1)(c) and 3(49)(d)\",\"reason\":\"The unrecovered $1.3 billion loss is serious property damage, and a systemic-risk model provider must report serious incidents even when staff approved the transfers.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 310,
+  "out_tok": 986,
+  "cost": 0.000524
+ }
+}
